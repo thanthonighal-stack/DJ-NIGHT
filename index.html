@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cochin Rhythm Gangs – Musical Mega Show</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bungee&family=Rajdhani:wght@500;700&display=swap">
+<style>
+:root{--bg:#07040f;--ink:#f4efff;--mute:#a79cc4;--pink:#ff2e93;--cyan:#27e8ff;--gold:#ffc61a;--violet:#7a3cff;--line:rgba(255,255,255,.14);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:calc(70px + env(safe-area-inset-top,0px));height:100%}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 18px/1.5 Rajdhani,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3,.disp{font-family:Bungee,Impact,sans-serif;font-weight:400;margin:0;line-height:1}
+a{color:inherit}
+/* nav */
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 5vw;background:rgba(7,4,15,.72);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:rgba(7,4,15,.9);z-index:19}
+.logo{font-family:Bungee,Impact,sans-serif;text-decoration:none;color:var(--pink);text-shadow:0 0 12px var(--pink)}
+.links{display:flex;gap:6px;flex-wrap:wrap}
+.links a{text-decoration:none;padding:6px 12px;border-radius:99px;font-weight:700;letter-spacing:.04em;transition:.25s}
+.links a:hover,.links a:focus-visible{background:var(--pink);box-shadow:0 0 18px var(--pink);outline:none}
+/* hero */
+.hero{position:relative;min-height:calc(100vh - 60px);display:grid;place-items:center;text-align:center;padding:60px 5vw 90px;overflow:hidden;isolation:isolate}
+.blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.55;z-index:-2;animation:drift 14s ease-in-out infinite alternate}
+.b1{width:46vmax;height:46vmax;background:var(--violet);left:-12vmax;top:-10vmax}
+.b2{width:38vmax;height:38vmax;background:var(--pink);right:-10vmax;top:10vmax;animation-delay:-4s}
+.b3{width:30vmax;height:30vmax;background:var(--cyan);left:30%;bottom:-16vmax;animation-delay:-8s;opacity:.4}
+@keyframes drift{to{transform:translate(8vmax,6vmax) scale(1.2)}}
+.beams{position:absolute;inset:-30% 0 auto;height:130%;z-index:-1;display:flex;justify-content:space-around;pointer-events:none}
+.beams i{width:90px;height:100%;background:linear-gradient(to bottom,rgba(255,255,255,.35),transparent 70%);clip-path:polygon(45% 0,55% 0,100% 100%,0 100%);transform-origin:50% 0;animation:sweep 5s ease-in-out infinite alternate;mix-blend-mode:screen}
+.beams i:nth-child(odd){animation-direction:alternate-reverse;background:linear-gradient(to bottom,rgba(39,232,255,.5),transparent 70%)}
+.beams i:nth-child(even){background:linear-gradient(to bottom,rgba(255,46,147,.5),transparent 70%)}
+.beams i:nth-child(3n){animation-duration:7s}
+@keyframes sweep{from{transform:rotate(-28deg)}to{transform:rotate(28deg)}}
+.pres{letter-spacing:.5em;color:var(--mute);margin-bottom:14px}
+.title{font-size:clamp(2.6rem,10vw,8rem);position:relative;text-shadow:0 0 30px rgba(255,46,147,.6)}
+.title span{display:block}
+.title .g{color:transparent;-webkit-text-stroke:2px var(--cyan);text-shadow:0 0 30px rgba(39,232,255,.7);animation:flick 4s infinite}
+.title.glitch::before,.title.glitch::after{content:attr(data-t);position:absolute;inset:0;white-space:pre-line;opacity:0;pointer-events:none}
+.title.glitch::before{color:var(--cyan);transform:translateX(-6px)}
+.title.glitch::after{color:var(--pink);transform:translateX(6px)}
+.title.glitch.on::before,.title.glitch.on::after{opacity:.8}
+@keyframes flick{0%,92%,100%{opacity:1}94%{opacity:.4}96%{opacity:1}98%{opacity:.5}}
+.tag{font-size:clamp(1.1rem,3vw,1.7rem);margin:20px 0 6px;color:var(--gold)}
+.when{font-size:1.2rem;color:var(--mute)}
+.vinyl{position:absolute;right:6vw;bottom:9vh;width:clamp(90px,16vw,200px);aspect-ratio:1;border-radius:50%;background:repeating-radial-gradient(#111 0 3px,#222 4px 5px);box-shadow:0 0 40px var(--violet);animation:spin 3s linear infinite;z-index:-1}
+.vinyl::after{content:"";position:absolute;inset:34%;border-radius:50%;background:conic-gradient(var(--pink),var(--gold),var(--cyan),var(--pink));box-shadow:0 0 0 6px #000}
+@keyframes spin{to{transform:rotate(1turn)}}
+.eq{position:absolute;left:0;right:0;bottom:0;height:90px;display:flex;align-items:flex-end;gap:3px;padding:0 2px;z-index:-1;opacity:.85}
+.eq b{flex:1;background:linear-gradient(to top,var(--pink),var(--cyan));border-radius:3px 3px 0 0;height:20%;animation:bounce 1s ease-in-out infinite alternate}
+@keyframes bounce{to{height:100%}}
+.cta{display:inline-block;margin-top:30px;padding:14px 30px;border-radius:99px;background:linear-gradient(90deg,var(--pink),var(--violet));font-family:Bungee,Impact,sans-serif;text-decoration:none;box-shadow:0 0 30px rgba(255,46,147,.6);animation:pulse 1.6s infinite}
+@keyframes pulse{50%{transform:scale(1.07);box-shadow:0 0 55px rgba(255,46,147,.9)}}
+#fx{position:fixed;inset:0;pointer-events:none;z-index:30}
+/* marquee */
+.marq{background:var(--gold);color:#000;overflow:hidden;white-space:nowrap;transform:rotate(-1.2deg);margin:-20px -10px 0;padding:10px 0;position:relative;z-index:2}
+.marq div{display:inline-block;animation:slide 22s linear infinite;font-family:Bungee,Impact,sans-serif}
+@keyframes slide{to{transform:translateX(-50%)}}
+section{padding:90px 5vw;max-width:1150px;margin:auto}
+h2{font-size:clamp(1.8rem,5vw,3.4rem);margin-bottom:30px}
+h2 em{font-style:normal;color:var(--pink);text-shadow:0 0 16px var(--pink)}
+/* countdown */
+.cd{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;max-width:760px}
+.cd div{border:1px solid var(--line);border-radius:18px;padding:22px 8px;text-align:center;background:linear-gradient(160deg,rgba(122,60,255,.25),rgba(255,46,147,.12))}
+.cd strong{display:block;font:400 clamp(2rem,8vw,4.4rem)/1 Bungee,Impact,sans-serif;color:var(--cyan);text-shadow:0 0 18px var(--cyan)}
+.cd strong.tick{animation:pop .35s}
+@keyframes pop{40%{transform:scale(1.18);color:#fff}}
+.cd small{color:var(--mute);font-size:1rem}
+/* programme */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{position:relative;border-radius:20px;padding:26px;background:#120a24;border:1px solid var(--line);overflow:hidden;transition:transform .3s,box-shadow .3s}
+.card::before{content:"";position:absolute;inset:-60%;background:conic-gradient(from 0deg,transparent,var(--c,var(--pink)),transparent 30%);animation:spin 6s linear infinite;opacity:.35}
+.card::after{content:"";position:absolute;inset:2px;border-radius:18px;background:#120a24}
+.card>*{position:relative;z-index:1}
+.card:hover{transform:translateY(-8px) rotate(-1deg);box-shadow:0 14px 40px color-mix(in srgb,var(--c,var(--pink)) 50%,transparent)}
+.card h3{font-size:1.5rem;margin-bottom:8px;color:var(--c,var(--pink))}
+.card p{margin:0;color:var(--mute)}
+.who{font-size:1.5rem;color:var(--ink)!important;font-weight:700}
+.wide{grid-column:1/-1;text-align:center}
+.wide h3{font-size:1.2rem}
+.chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:12px}
+.chips span{padding:8px 20px;border-radius:99px;border:1px solid var(--cyan);color:var(--cyan);font-weight:700;transition:.25s}
+.chips span:hover{background:var(--cyan);color:#000;box-shadow:0 0 20px var(--cyan)}
+/* game */
+.game{border-radius:26px;border:1px solid var(--line);background:#0c0620;padding:20px;position:relative}
+.hud{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-weight:700;font-size:1.2rem;margin-bottom:12px}
+.hud b{color:var(--gold)}
+canvas#cv{width:100%;aspect-ratio:16/9;display:block;border-radius:16px;background:radial-gradient(circle at 50% 0,#2a0f55,#07040f 70%);cursor:crosshair;touch-action:manipulation}
+.ov{position:absolute;inset:60px 20px 20px;display:grid;place-items:center;text-align:center;background:rgba(7,4,15,.85);border-radius:16px;padding:20px;backdrop-filter:blur(4px)}
+.ov[hidden]{display:none}
+.ov h3{font-size:clamp(1.5rem,5vw,2.6rem);color:var(--gold);margin-bottom:10px}
+.ov p{margin:6px auto;max-width:46ch;color:var(--mute)}
+.ticket{display:inline-block;margin:12px 0;padding:12px 24px;border:2px dashed var(--gold);border-radius:12px;font:400 1.8rem Bungee,Impact,sans-serif;color:var(--gold);animation:pulse 1.2s infinite}
+button{font:inherit;cursor:pointer;border:0}
+.btn{padding:12px 30px;border-radius:99px;background:var(--cyan);color:#000;font-family:Bungee,Impact,sans-serif;box-shadow:0 0 22px rgba(39,232,255,.6)}
+.btn:hover,.btn:focus-visible{transform:scale(1.06)}
+/* venue */
+.venue{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;align-items:stretch}
+.venue .card{padding:30px}
+.venue a{color:var(--cyan);word-break:break-all}
+.jub{text-align:center;color:var(--gold);font-family:Bungee,Impact,sans-serif;margin-top:20px;font-size:1.3rem;text-shadow:0 0 18px rgba(255,198,26,.6)}
+footer{text-align:center;padding:40px 5vw 60px;color:var(--mute);border-top:1px solid var(--line)}
+.rv{opacity:0;transform:translateY(40px) scale(.96);transition:1s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media(max-width:640px){.links a{padding:5px 8px;font-size:.95rem}.logo{display:none}.vinyl{opacity:.5}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-iteration-count:1!important;transition:none!important}}
+</style>
+</head>
+<body>
+<canvas id="fx"></canvas>
+<nav>
+  <a class="logo" href="#top">CRG LIVE</a>
+  <div class="links"><a href="#top">Home</a><a href="#count">Countdown</a><a href="#show">Show</a><a href="#lucky">Lucky draw</a><a href="#venue">Venue</a></div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+  <div class="beams"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="vinyl"></div>
+  <div class="eq" id="eq"></div>
+  <div>
+    <div class="pres">PRESENTS</div>
+    <h1 class="title glitch" id="ttl" data-t="COCHIN&#10;RHYTHM&#10;GANGS"><span>COCHIN</span><span class="g">RHYTHM</span><span>GANGS</span></h1>
+    <p class="tag">Musical Mega Show &amp; DJ Night</p>
+    <p class="when">1 Jan 2027 &nbsp;•&nbsp; 7:30 PM &nbsp;•&nbsp; Holy Family Church, Mankuzhy</p>
+    <a class="cta" href="#lucky">Play Lucky Shot</a>
+  </div>
+</header>
+
+<div class="marq"><div id="mq"></div></div>
+
+<section id="count">
+  <h2 class="rv">Doors open in <em>…</em></h2>
+  <div class="cd rv" id="cd" aria-live="off">
+    <div><strong id="d">00</strong><small>Days</small></div>
+    <div><strong id="h">00</strong><small>Hours</small></div>
+    <div><strong id="m">00</strong><small>Minutes</small></div>
+    <div><strong id="s">00</strong><small>Seconds</small></div>
+  </div>
+</section>
+
+<section id="show">
+  <h2 class="rv">The <em>night</em> lineup</h2>
+  <div class="grid">
+    <div class="card rv" style="--c:var(--pink)"><h3>Hosted by</h3><p class="who">Mankuzhy Youth</p><p>A Golden Jubilee celebration for the parish.</p></div>
+    <div class="card rv" style="--c:var(--cyan)"><h3>Inauguration</h3><p class="who">Sri. Manoj Moothedan</p><p>MLA</p></div>
+    <div class="card rv" style="--c:var(--gold)"><h3>Lamp lighting</h3><p class="who">Fr. Paul Raj Kodiyan</p><p>Opening the evening</p></div>
+    <div class="card rv wide" style="--c:var(--violet)"><h3>Programme</h3>
+      <div class="chips"><span>Live music</span><span>Spot dub</span><span>Figure show</span><span>Dance</span><span>Lucky draw</span></div></div>
+  </div>
+</section>
+
+<section id="lucky">
+  <h2 class="rv">Lucky <em>Shot</em></h2>
+  <div class="game rv">
+    <div class="hud"><span>Score <b id="sc">0</b></span><span>Time <b id="tm">20</b>s</span><span>Combo <b id="cb">x1</b></span></div>
+    <canvas id="cv" width="1000" height="560" aria-label="Lucky Shot game"></canvas>
+    <div class="ov" id="ov"><div>
+      <h3>Shoot the beats</h3>
+      <p>Tap or click the glowing discs for points. Golden stars are worth 50. Hit three in a row to build a combo. Miss a shot and your combo resets.</p>
+      <p>Score 150 or more to win a lucky draw ticket for the night.</p>
+      <button class="btn" id="go">Start shooting</button>
+    </div></div>
+  </div>
+</section>
+
+<section id="venue">
+  <h2 class="rv">Find <em>us</em></h2>
+  <div class="venue">
+    <div class="card rv" style="--c:var(--cyan)"><h3>Venue</h3><p class="who">Holy Family Church, Mankuzhy</p><p>Golden Jubilee year, 1978–2028</p>
+      <p style="margin-top:12px"><a href="https://maps.app.goo.gl/cBB9rLmzKgo4nrja6?g_st=ic" target="_blank" rel="noopener">Open in Google Maps</a></p></div>
+    <div class="card rv" style="--c:var(--pink)"><h3>Contact</h3>
+      <p class="who"><a href="tel:+919847455728" style="text-decoration:none">+91 98474 55728</a></p>
+      <p><a href="mailto:holyfamilychurch@gmail.com">holyfamilychurch@gmail.com</a></p></div>
+  </div>
+  <p class="jub rv">Golden Jubilee • 1978–2028</p>
+</section>
+<footer>Cochin Rhythm Gangs × Mankuzhy Youth • Holy Family Church, Mankuzhy</footer>
+
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+/* equalizer + marquee */
+var eq=$('eq');for(var i=0;i<56;i++){var b=document.createElement('b');b.style.animationDuration=(.5+Math.random()*.9)+'s';b.style.animationDelay=(-Math.random())+'s';eq.appendChild(b)}
+var t='COCHIN RHYTHM GANGS ✦ MUSICAL MEGA SHOW ✦ JAN 1 2027 ✦ LIVE MUSIC ✦ DJ NIGHT ✦ ';$('mq').textContent=t+t+t+t;
+/* glitch */
+setInterval(function(){var e=$('ttl');e.classList.add('on');setTimeout(function(){e.classList.remove('on')},140)},3200);
+/* reveal */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
+document.querySelectorAll('.rv').forEach(function(e){io.observe(e)});
+/* countdown */
+var target=new Date('2027-01-01T19:30:00+05:30').getTime(),last={};
+function set(id,v){var e=$(id),s=String(v).padStart(2,'0');if(last[id]!==s){e.textContent=s;e.classList.remove('tick');void e.offsetWidth;e.classList.add('tick');last[id]=s}}
+function tick(){var n=target-Date.now();if(n<=0){$('cd').innerHTML='<div style="grid-column:1/-1"><strong>LIVE NOW</strong></div>';clearInterval(iv);return}
+set('d',Math.floor(n/864e5));set('h',Math.floor(n/36e5)%24);set('m',Math.floor(n/6e4)%60);set('s',Math.floor(n/1e3)%60)}
+var iv=setInterval(tick,1000);tick();
+/* confetti / splash layer */
+var fx=$('fx'),fc=fx.getContext('2d'),P=[],cols=['#ff2e93','#27e8ff','#ffc61a','#7a3cff','#fff'];
+function rs(){fx.width=innerWidth;fx.height=innerHeight}rs();addEventListener('resize',rs);
+function burst(x,y,n,pw){for(var i=0;i<n;i++){var a=Math.random()*6.283,v=(Math.random()*.8+.2)*pw;P.push({x:x,y:y,vx:Math.cos(a)*v,vy:Math.sin(a)*v-2,l:1,c:cols[i%5],r:Math.random()*4+2})}}
+(function loop(){fc.clearRect(0,0,fx.width,fx.height);P=P.filter(function(p){return p.l>0});P.forEach(function(p){p.x+=p.vx;p.y+=p.vy;p.vy+=.12;p.l-=.014;fc.globalAlpha=Math.max(p.l,0);fc.fillStyle=p.c;fc.beginPath();fc.arc(p.x,p.y,p.r,0,6.283);fc.fill()});requestAnimationFrame(loop)})();
+document.addEventListener('pointerdown',function(e){burst(e.clientX,e.clientY,10,5)});
+document.querySelector('.cta').addEventListener('click',function(e){burst(e.clientX,e.clientY,60,10)});
+/* game */
+var cv=$('cv'),c=cv.getContext('2d'),W=1000,H=560,T=[],score=0,time=20,combo=0,run=false,shots=[],tmr,spawn;
+function mk(){var gold=Math.random()<.14,r=gold?26:34+Math.random()*16;T.push({x:Math.random()<.5?-r:W+r,y:80+Math.random()*(H-160),r:r,vx:(Math.random()*2.2+1.2+(20-time)*.06)*(Math.random()<.5?1:-1),ph:Math.random()*6,gold:gold,hue:Math.random()*360,pts:gold?50:10+Math.round(60/r)*2});var t=T[T.length-1];t.vx=Math.abs(t.vx)*(t.x<0?1:-1)}
+function star(x,y,r,rot){c.beginPath();for(var i=0;i<10;i++){var a=rot+i*Math.PI/5,q=i%2?r*.45:r;c.lineTo(x+Math.cos(a)*q,y+Math.sin(a)*q)}c.closePath()}
+function draw(){c.clearRect(0,0,W,H);
+T.forEach(function(t){t.x+=t.vx;t.y+=Math.sin(Date.now()/400+t.ph)*1.2;t.hue+=1.5;
+c.save();c.shadowBlur=26;
+if(t.gold){c.shadowColor='#ffc61a';c.fillStyle='#ffc61a';star(t.x,t.y,t.r*1.3,Date.now()/300);c.fill()}
+else{var col='hsl('+t.hue+',100%,60%)';c.shadowColor=col;c.strokeStyle=col;c.lineWidth=6;c.beginPath();c.arc(t.x,t.y,t.r,0,6.283);c.stroke();c.lineWidth=3;c.beginPath();c.arc(t.x,t.y,t.r*.55,0,6.283);c.stroke();c.fillStyle=col;c.beginPath();c.arc(t.x,t.y,t.r*.15,0,6.283);c.fill()}
+c.restore()});
+T=T.filter(function(t){return t.x>-80&&t.x<W+80});
+shots=shots.filter(function(s){return s.l>0});shots.forEach(function(s){s.l-=.05;c.strokeStyle=s.hit?'#ffc61a':'rgba(255,255,255,.7)';c.lineWidth=3;c.globalAlpha=s.l;c.beginPath();c.arc(s.x,s.y,(1-s.l)*50+8,0,6.283);c.stroke();c.globalAlpha=1;
+if(s.txt){c.fillStyle='#ffc61a';c.font='28px Bungee,Impact,sans-serif';c.textAlign='center';c.fillText(s.txt,s.x,s.y-(1-s.l)*60-20)}});
+if(run)requestAnimationFrame(draw)}
+function hud(){$('sc').textContent=score;$('tm').textContent=time;$('cb').textContent='x'+(1+Math.floor(combo/3))}
+function shoot(e){if(!run)return;var r=cv.getBoundingClientRect(),x=(e.clientX-r.left)*W/r.width,y=(e.clientY-r.top)*H/r.height,hit=null;
+for(var i=T.length-1;i>=0;i--){var t=T[i],d=Math.hypot(t.x-x,t.y-y);if(d<t.r*(t.gold?1.3:1)+8){hit=i;break}}
+if(hit!==null){var t=T[hit],g=t.pts*(1+Math.floor(combo/3));score+=g;combo++;T.splice(hit,1);shots.push({x:x,y:y,l:1,hit:1,txt:'+'+g});burst(e.clientX,e.clientY,t.gold?50:20,t.gold?9:6)}
+else{combo=0;shots.push({x:x,y:y,l:1})}hud()}
+cv.addEventListener('pointerdown',shoot);
+function start(){score=0;time=20;combo=0;T=[];shots=[];run=true;$('ov').hidden=true;hud();draw();
+spawn=setInterval(function(){if(T.length<9)mk()},520);
+tmr=setInterval(function(){time--;hud();if(time<=0)end()},1000)}
+function end(){run=false;clearInterval(tmr);clearInterval(spawn);
+var win=score>=150,ov=$('ov');ov.hidden=false;
+if(win){var no='CRG-'+String(Math.floor(1000+Math.random()*9000));ov.innerHTML='<div><h3>You scored '+score+'!</h3><p>You’re in the lucky draw. Keep this ticket and show it at the venue.</p><div class="ticket">'+no+'</div><br><button class="btn" id="go">Shoot again</button></div>';
+for(var k=0;k<8;k++)setTimeout(function(){burst(Math.random()*innerWidth,Math.random()*innerHeight*.6,60,9)},k*220)}
+else ov.innerHTML='<div><h3>You scored '+score+'</h3><p>You need 150 to win a ticket. Golden stars are worth 50, so aim for those.</p><button class="btn" id="go">Try again</button></div>';
+$('go').onclick=start}
+$('go').onclick=start;
+})();
+</script>
+</body>
+</html>
